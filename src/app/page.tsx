@@ -50,7 +50,7 @@ export default function RandomQuoteAuto() {
           <div className="p-2 bg-zinc-800/60 rounded-2xl">
             <Quote className="h-6 w-6" />
           </div>
-          <CardTitle className="text-xl font-semibold">Random Quote Generator</CardTitle>
+          <CardTitle className="text-xl font-semibold">Timeless Wisdom</CardTitle>
         </CardHeader>
         <CardContent>
           <AnimatePresence mode="wait">
